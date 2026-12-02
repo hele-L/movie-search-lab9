@@ -1,0 +1,17 @@
+{
+  "name": "movie-search",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MongoDB Atlas + Express + React + Node.js + Deployment on Render",
+  "scripts": {
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "node server/server.js",
+    "dev": "concurrently \"node server/server.js\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

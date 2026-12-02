@@ -14,7 +14,7 @@ export default function App() {
   useEffect(() => {
     async function checkSession() {
       try {
-        const response = await fetch("http://localhost:3001/api/me", {
+        const response = await fetch("/api/me", {
           credentials: "include",
         });
 
